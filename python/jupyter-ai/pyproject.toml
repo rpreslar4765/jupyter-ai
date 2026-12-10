@@ -51,18 +51,18 @@ rtc-jsd = ["jupyter_server_documents>=0.3.3,<0.4.0", "jupyterlab_notebook_awaren
 # This is the single source of truth for docs dependencies, used by both Read
 # the Docs (see .readthedocs.yaml) and the docs CI workflow.
 docs = [
-  "sphinx",
-  "myst_parser",
-  "shibuya",
-  "sphinx-copybutton",
-  "sphinx-design",
-  "sphinx-tabs",
+  "sphinx>=7,<9",
+  "myst_parser>=3,<5",
+  "shibuya>=2024.8.0,<2027",
+  "sphinx-copybutton>=0.5,<0.6",
+  "sphinx-design>=0.6,<0.7",
+  "sphinx-tabs>=3,<4",
   # Renders the {mermaid} directive (dependency graphs, etc.) in the docs.
-  "sphinxcontrib-mermaid",
+  "sphinxcontrib-mermaid>=1,<2",
   # Auto-generated subpackage API reference. autodoc/napoleon/linkcode are
   # Sphinx core (no dep); autodoc_pydantic is third-party and renders the
   # Pydantic model docs. See docs/source/_ext/autodoc_subpackages.py.
-  "autodoc_pydantic",
+  "autodoc_pydantic>=2,<3",
 ]
 
 [project.urls]

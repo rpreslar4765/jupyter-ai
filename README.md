@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/source/_static/jupyter_logo.png" alt="Jupyter logo" width="120">
+  <img src="docs/source/_static/jupyter_logo.svg" alt="Jupyter logo" width="120">
 </p>
 
 <h1 align="center">Jupyter AI</h1>

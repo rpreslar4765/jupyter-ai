@@ -152,9 +152,7 @@ command, which allows you to quickly attach a file given its path. This will
 open an auto-complete menu that helps navigate your workspace's file tree to
 find the right file to add.
 
-<video controls width="800">
-    <source src="../_static/chat-attach-file.mov" type="video/mp4">
-</video>
+<img src="../_static/chat-attach-file.png" alt="Attaching files to Jupyter AI chat" width="800">
 
 
 ### Personas reply intelligently

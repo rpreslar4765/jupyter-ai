@@ -45,7 +45,7 @@ html_css_files = [
     "css/custom.css",
 ]
 
-html_logo = "_static/jupyter_logo.png"
+html_logo = "_static/jupyter_logo.svg"
 
 html_theme_options = {
     "accent_color": "orange",
